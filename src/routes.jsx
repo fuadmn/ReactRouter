@@ -2,8 +2,8 @@ import { createBrowserRouter } from "react-router";
 import App from "./App";
 import Home from "./pages/Home";
 import About from "./pages/About";
-import NotFound from './components/NotFound';
-import Contact from './pages/Contact';
+import NotFound from './components/NotFound'
+import Contact from './pages/Contact'
 
 const router = createBrowserRouter([
 
